@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Student\\PR4.2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7B57C7ED-661F-4CA5-A6B0-74E0176D717B}|PR4.2\\PR4.2.vcxproj|C:\\Student\\PR4.2\\PR4.2\\lab04.2_repos.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{7B57C7ED-661F-4CA5-A6B0-74E0176D717B}|PR4.2\\PR4.2.vcxproj|solutionrelative:PR4.2\\lab04.2_repos.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "lab04.2_repos.cpp",
+              "DocumentMoniker": "C:\\Student\\PR4.2\\PR4.2\\lab04.2_repos.cpp",
+              "RelativeDocumentMoniker": "PR4.2\\lab04.2_repos.cpp",
+              "ToolTip": "C:\\Student\\PR4.2\\PR4.2\\lab04.2_repos.cpp",
+              "RelativeToolTip": "PR4.2\\lab04.2_repos.cpp",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAC8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-10-27T11:23:11.867Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
